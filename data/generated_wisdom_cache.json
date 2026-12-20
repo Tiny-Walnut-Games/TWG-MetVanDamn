@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T21:03:14.047986",
+  "last_updated": "2026-12-20T11:47:34.506921",
   "quotes": [
     {
       "text": "In the mystical realm of testing, the Debug Paladin stands between ergonomic harmony and documentation destruction.",
@@ -4669,6 +4669,78 @@
       "buttsafe_certified": true,
       "generation_date": "2026-12-13T21:03:14.047984",
       "template_id": "buttsafe_wisdom"
+    },
+    {
+      "text": "The memory leak you can't reproduce is like the monster under the basement—real, but only when no one's looking.",
+      "author": "Oracle of Generated Wisdom",
+      "source": "Living Scroll Synthesis",
+      "volume": "Generated Series I",
+      "tags": [
+        "debugging",
+        "humor",
+        "proverb",
+        "mystery"
+      ],
+      "buttsafe_certified": true,
+      "generation_date": "2026-12-20T11:47:34.506854",
+      "template_id": "debugging_proverb_template"
+    },
+    {
+      "text": "In the digital territories of architecture, the Code Guardian stands between comfortable development and comfort corruption.",
+      "author": "Oracle of Generated Wisdom",
+      "source": "Living Scroll Synthesis",
+      "volume": "Generated Series I",
+      "tags": [
+        "lore",
+        "cheekdom",
+        "epic",
+        "guardian"
+      ],
+      "buttsafe_certified": true,
+      "generation_date": "2026-12-20T11:47:34.506888",
+      "template_id": "cheekdom_lore_template"
+    },
+    {
+      "text": "— **Debug Oracle**, Codex of Comfortable Coding, Chapter 1, Verse 1",
+      "author": "Oracle of Generated Wisdom",
+      "source": "Living Scroll Synthesis",
+      "volume": "Generated Series I",
+      "tags": [
+        "attribution",
+        "source",
+        "mystical"
+      ],
+      "buttsafe_certified": true,
+      "generation_date": "2026-12-20T11:47:34.506902",
+      "template_id": "scroll_attribution_template"
+    },
+    {
+      "text": "Documentation is not what you write for others; it's what you write for the you of six months from now.",
+      "author": "Oracle of Generated Wisdom",
+      "source": "Living Scroll Synthesis",
+      "volume": "Generated Series I",
+      "tags": [
+        "documentation",
+        "philosophy",
+        "truth"
+      ],
+      "buttsafe_certified": true,
+      "generation_date": "2026-12-20T11:47:34.506911",
+      "template_id": "documentation_philosophy"
+    },
+    {
+      "text": "Documentation is not what you write for others; it's what you write for the you of six months from now.",
+      "author": "Oracle of Generated Wisdom",
+      "source": "Living Scroll Synthesis",
+      "volume": "Generated Series I",
+      "tags": [
+        "documentation",
+        "philosophy",
+        "truth"
+      ],
+      "buttsafe_certified": true,
+      "generation_date": "2026-12-20T11:47:34.506919",
+      "template_id": "documentation_philosophy"
     }
   ]
 }
